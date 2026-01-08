@@ -1,0 +1,3 @@
+Crime analysis uses statistical methods to detect trends.
+Night crimes often increase due to reduced surveillance.
+Time-based crime analysis helps police allocate police resources effectively.

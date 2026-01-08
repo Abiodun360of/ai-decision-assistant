@@ -1,0 +1,5 @@
+date,crime_type,shift
+2024-01-01,Robbery,Night
+2024-01-02,Assault,Night
+2024-01-03,Robbery,Day
+2024-01-04,Theft,Night
